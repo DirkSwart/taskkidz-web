@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="Ee96eMXlplakSU-93Ezgtq243y8Rp74URuyOFs9_NmE" />
-<title>TaskKidz — Chores made rewarding</title>
-<meta name="description" content="TaskKidz turns everyday chores into rewarding challenges. Kids stay motivated, parents stay in control. A family chore-and-rewards app.">
+<title>TaskKidz &mdash; Chores, rewards, and a phone that locks itself</title>
+<meta name="description" content="TaskKidz turns everyday chores into rewarding challenges. Set chores, track allowance, and lock your child's phone when tasks are overdue.">
 <style>
   :root{
     --orange:#FF7A00; --orange-d:#E86E00; --purple:#7B3FBF; --deep:#3A2A5C;
@@ -54,6 +54,9 @@
     color:var(--orange);margin-bottom:8px
   }
   section.how h2{text-align:center;font-size:clamp(24px,3.5vw,32px);font-weight:800;letter-spacing:-.6px;margin-bottom:36px}
+  section.how p.lede{
+    text-align:center;color:var(--muted);max-width:56ch;margin:-22px auto 32px;font-size:16.5px
+  }
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .step{
     background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 22px;
@@ -99,6 +102,10 @@
     .vgrid{grid-template-columns:1fr}
     section.value{padding:34px 22px;border-radius:22px}
   }
+  @media(max-width:560px){
+    nav{flex-direction:column;gap:8px;text-align:center}
+    nav a.nav-link{margin:0 9px}
+  }
 </style>
 </head>
 <body>
@@ -107,6 +114,8 @@
     <a class="brand" href="index.html">Task<span class="k">Kidz</span></a>
     <div>
       <a class="nav-link" href="#how">How it works</a>
+      <a class="nav-link" href="#lock">Phone lock</a>
+      <a class="nav-link" href="get-started.html">Getting started</a>
       <a class="nav-link" href="privacy.html">Privacy</a>
     </div>
   </nav>
@@ -115,7 +124,7 @@
     <!-- Replace src with your hosted logo URL (or keep a local file next to this page) -->
     <img class="logo-img" src="email-header.jpg" alt="TaskKidz" onerror="this.style.display='none'">
     <h1>Chores that kids <span class="hl">actually want</span> to do</h1>
-    <p class="sub">TaskKidz turns everyday chores into rewarding challenges. Kids stay motivated — parents stay in control.</p>
+    <p class="sub">Set chores, track allowance, and lock your child's phone when tasks are overdue. Kids stay motivated &mdash; parents stay in control.</p>
     <div class="cta-row">
       <a class="btn primary" href="#download">Get TaskKidz</a>
       <a class="btn ghost" href="#how">See how it works</a>
@@ -128,21 +137,44 @@
     <div class="steps">
       <div class="step">
         <span class="n">01</span>
-        <div class="ico">✏️</div>
+        <div class="ico">&#9999;&#65039;</div>
         <h3>Parents create tasks</h3>
-        <p>Set up a chore in seconds — pick a reward, and assign it to a kid.</p>
+        <p>Set up a chore in seconds &mdash; pick a reward, and assign it to a kid.</p>
       </div>
       <div class="step">
         <span class="n">02</span>
-        <div class="ico">🏃</div>
+        <div class="ico">&#127939;</div>
         <h3>Kids complete &amp; earn</h3>
         <p>Kids see what to do, snap a photo as proof, and tap Done.</p>
       </div>
       <div class="step">
         <span class="n">03</span>
-        <div class="ico">✅</div>
+        <div class="ico">&#9989;</div>
         <h3>Approve &amp; reward</h3>
         <p>Review, approve, and the reward lands in their balance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="lock">
+    <div class="eyebrow">The difference</div>
+    <h2>A phone that locks itself</h2>
+    <p class="lede">Miss a due time and your child's Android phone locks to a TaskKidz screen showing exactly what needs doing. Finishing the chore unlocks it &mdash; so you don't have to nag, and they don't have to argue.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="ico">&#128274;</div>
+        <h3>Overdue means locked</h3>
+        <p>The phone locks when a chore runs late, and unlocks the moment it's marked done.</p>
+      </div>
+      <div class="step">
+        <div class="ico">&#127769;</div>
+        <h3>Bedtimes, handled</h3>
+        <p>Set a bedtime and a wake time. The phone winds down at night and comes back in the morning on its own.</p>
+      </div>
+      <div class="step">
+        <div class="ico">&#127384;</div>
+        <h3>Emergencies always work</h3>
+        <p>A locked phone can always call emergency services &mdash; and reach you with one tap.</p>
       </div>
     </div>
   </section>
@@ -151,9 +183,9 @@
     <h2>Motivation for kids. <span class="o">Control for parents.</span></h2>
     <p>TaskKidz makes chores feel like a game for kids, while giving parents a clear, simple way to manage it all.</p>
     <div class="vgrid">
-      <div class="vitem"><div class="vh">🔒 Privacy first</div><div class="vp">No location tracking, no ads. We collect only a name and email — nothing more about your kids.</div></div>
-      <div class="vitem"><div class="vh">🗑️ You're in control</div><div class="vp">Delete your family and all data any time, right from the app. Photos auto-delete daily.</div></div>
-      <div class="vitem"><div class="vh">👨‍👩‍👧 Built for families</div><div class="vp">Kids sign in with a simple PIN — no email or account details needed for children.</div></div>
+      <div class="vitem"><div class="vh">&#128274; Privacy first</div><div class="vp">No location tracking, no ads. We collect only a name and email &mdash; nothing more about your kids.</div></div>
+      <div class="vitem"><div class="vh">&#128465;&#65039; You're in control</div><div class="vp">Delete your family and all data any time, right from the app. Chore photos are removed once you've reviewed them.</div></div>
+      <div class="vitem"><div class="vh">&#128104;&#8205;&#128105;&#8205;&#128103; Built for families</div><div class="vp">Kids sign in with a simple PIN &mdash; no email or account details needed for children.</div></div>
     </div>
   </section>
 
@@ -171,11 +203,13 @@
   <div class="wrap">
     <div class="links">
       <a href="#how">How it works</a>
+      <a href="#lock">Phone lock</a>
+      <a href="get-started.html">Getting started</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="delete-account.html">Delete Account</a>
       <a href="mailto:support@taskkidz.com">Contact</a>
     </div>
-    TaskKidz by Biddio Pty Ltd · Perth, WA
+    TaskKidz by Biddio Pty Ltd &middot; Perth, WA
   </div>
 </footer>
 </body>
