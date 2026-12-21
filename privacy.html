@@ -81,7 +81,7 @@
   <section class="hero">
     <span class="eyebrow">Privacy Policy</span>
     <h1>Your family's privacy, in plain language</h1>
-    <p class="updated">Last updated: 28 July 2026 &nbsp;&middot;&nbsp; TaskKidz, operated by Biddio Pty Ltd (Perth, Australia)</p>
+    <p class="updated">Last updated: 21 December 2026 &nbsp;&middot;&nbsp; TaskKidz, operated by Biddio Pty Ltd (Perth, Australia)</p>
   </section>
 
   <main>
@@ -122,6 +122,7 @@
       <tr><td>Device &amp; notification token</td><td>So we can send notifications to the right device, and so a parent can see which devices a child has signed in on.</td></tr>
       <tr><td>Screen-time settings</td><td>Lock schedules, bedtimes, wake times, and whether protection is currently active on a child's phone.</td></tr>
       <tr><td>Crash &amp; diagnostics</td><td>When something goes wrong we receive a technical report, so we can fix it and see which parts of the app fail most often.</td></tr>
+      <tr><td>Subscription status</td><td>If a parent subscribes to Premium: whether the subscription is active, which plan, when it renews or ends, and Google Play's purchase reference. Linked to the parent's account only, never a child's.</td></tr>
       <tr><td>App activity</td><td>Which chores were completed and approved, and when &mdash; the record the app is built around.</td></tr>
     </table>
 
@@ -131,13 +132,14 @@
       <span class="pill no">No child email or contact details</span>
       <span class="pill no">No date of birth or age</span>
       <span class="pill no">No advertising identifiers</span>
-      <span class="pill no">No payment or financial data</span>
+      <span class="pill no">No card or bank details</span>
       <span class="pill no">No health data</span>
       <span class="pill no">No audio or recordings</span>
       <span class="pill no">No contacts or calendar</span>
       <span class="pill no">No browsing history</span>
       <span class="pill no">No files from your device</span>
     </p>
+    <p>Premium subscriptions are paid through Google Play. Google takes your payment &mdash; we never see your card or bank details. The allowance amounts a parent records in TaskKidz are family records only; no real money moves through the app.</p>
     <p>Children do not provide an email address or any contact information to use TaskKidz. A child signs in with a first name and a PIN set up by their parent.</p>
 
     <h2><span class="num">3</span> How we use information</h2>
@@ -146,6 +148,7 @@
       <li>To lock and unlock a child's phone according to the chores and schedule their parent has set (see section 5).</li>
       <li>To send a parent important account emails &mdash; sign-up confirmation, a welcome message, and password resets.</li>
       <li>To send in-app notifications (for example, when a chore needs approval).</li>
+      <li>To manage Premium subscriptions &mdash; unlocking Premium features for your family when you subscribe, and switching them off if the subscription ends.</li>
       <li>To keep the app secure and diagnose technical problems.</li>
     </ul>
     <p>We do <strong>not</strong> use your information for advertising, we do not sell it, and we do not build advertising profiles of you or your children.</p>
@@ -183,7 +186,10 @@
     <table class="datatable">
       <tr><th>Provider</th><th>What it handles</th></tr>
       <tr><td>Supabase</td><td>Our secure database, sign-in, and file storage (backend infrastructure).</td></tr>
-      <tr><td>Expo</td><td>Delivers push notifications to devices.</td></tr>
+      <tr><td>Expo</td><td>Sends push notifications to devices.</td></tr>
+      <tr><td>Google Firebase Cloud Messaging</td><td>Delivers notifications and lock/unlock signals to Android devices. Receives a device token only.</td></tr>
+      <tr><td>RevenueCat</td><td>Manages Premium subscriptions. Receives an account ID and subscription and purchase details from Google Play &mdash; no card details, and nothing about children.</td></tr>
+      <tr><td>Google Play</td><td>Processes Premium payments, under Google's own privacy policy.</td></tr>
       <tr><td>Resend</td><td>Sends account emails (to parents only &mdash; never to children).</td></tr>
       <tr><td>Sentry</td><td>Monitors for technical errors so we can fix them.</td></tr>
     </table>
